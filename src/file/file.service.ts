@@ -7,6 +7,7 @@ import * as uuid from "uuid"
 export class FileService {
     async savefile(file:any){
         try {
+            //const {v4} = await import("uuid")
             const fileName = uuid.v4()+".jpg"
             const filePath = path.resolve(__dirname, "../..", "static");
             if(!fs.existsSync(filePath)){
