@@ -53,20 +53,20 @@ describe("Users controller test", () => {
         })
     })
 
-    // describe("findAll user test", () => {
-    //     describe("when findAll is called",  () => {
-    //         let users: User[]
-    //         beforeAll(async () => {
-    //             users = await usersController.findAll()
-    //         })
+    describe("findAll user test", () => {
+        describe("when findAll is called",  () => {
+            let users: User[]
+            beforeAll(async () => {
+                users = await usersController.findAll()
+            })
 
-    //         it("findAll", () => {
-    //             expect(usersService.findAll).toHaveBeenCalled()
-    //         })
-    //         it('then it should return user', () => {
-    //             expect(users).toEqual([userStub()])
-    //         })
-    //     })
-    // })
+            it("findAll", () => {
+                expect(usersService.findAll).toHaveBeenCalled()
+            })
+            it('then it should return user', () => {
+                expect(users).toEqual([userStub()])
+            })
+        })
+    })
 
 })
